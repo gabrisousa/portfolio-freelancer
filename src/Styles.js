@@ -485,31 +485,7 @@ padding: 150px 150px 100px 150px;
 `;
 
 
-export const Projetos2 = styled.div`
 
-display: flex;
-justify-content: center;
-flex-direction: column;
-align-items: center;
-padding: 150px;
-
-
-
-
- @media (max-width: 768px) {
-    padding: 20px;
-    margin-top: 280px;
-    gap: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    
-    
-
-    
-  }
-`;
 
 
 
@@ -642,7 +618,8 @@ img {
 
 export const TecnologiasP3 = styled.div`
 margin-top: 10px;
-gap: 5px;
+display: flex;
+gap: 20px;
 
 img {
   height: 35px;

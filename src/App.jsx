@@ -8,15 +8,21 @@ import Logo2 from './assets/Logo2.png'
 import FotoPerfil from './assets/foto.png'
 import FotoProjeto1 from './assets/Imagem-projeto1.png'
 import FotoProjeto2 from './assets/Imagem-projeto2.png'
-import FotoProjeto3 from './assets/Imagem-projeto3.png'
-import FotoProjeto4 from './assets/Imagem-projeto4.png'
-import FotoProjeto5 from './assets/Imagem-projeto5.png'
-import FotoProjeto6 from './assets/Imagem-projeto6.png'
-import FotoProjeto7 from './assets/Imagem-projeto7.png'
-import FotoProjeto8 from './assets/Imagem-projeto8.png'
-import FotoProjeto9 from './assets/Imagem-projeto9.png'
-import FotoProjeto10 from './assets/Imagem-projeto10.png'
 import VideoFundo from './assets/videoFundo.mp4'
+import ReactIcon from "./assets/react.svg";
+import NodeIcon from "./assets/nodejs.svg";
+import JavaIcon from "./assets/javascript.svg";
+import ViteIcon from "./assets/vitejs.svg";
+import StyledIcon from "./assets/styledcomponents.svg";
+import FrameIcon from "./assets/framer-motion-white.svg";
+import ExpressIcon from "./assets/express-white.svg";
+import MongoIcon from "./assets/mongodb.svg";
+
+
+
+
+
+
 
 
 // Styled Components
@@ -27,8 +33,7 @@ import {
   Projeto, FotoP1, Projeto1, CaixaVideo, TecnologiasP1, 
   TecnologiasP3, Contatos, Form, Footer, Logo2Img, CaixaContatos, 
   Serviços, ServiçosTitulo, ServiçosDescrição, ListaServiços,
-  Nome, Inicio, Descricao, Foto, FotoImg, CaixaProjeto,
-  Projetos2
+  Nome, Inicio, Descricao, Foto, FotoImg, CaixaProjeto
 } from './Styles'
 
 // Ícones
@@ -204,8 +209,49 @@ function App() {
         </motion.div>
 
         <Projetos id='projetos'>
-  <h1 className='Titulo-Projetos'>Projetos Profissionais</h1>
+  <h1 className='Titulo-Projetos'>Projetos em Destaque</h1>
   <Projeto>
+
+    <motion.div 
+      variants={variants2} 
+      initial="hidden" 
+      whileInView="show" 
+      viewport={{ once: true, amount: 0.2 }} 
+    >
+      <CaixaProjeto>
+        <Projeto1>
+          <FotoP1 className='FotoP1' src={FotoProjeto1} alt="Projeto 1"/>
+          <div className='overlay1'>
+            <h3>Requiem Protocol – Sistema de Monitoramento e Segurança</h3>
+            <a href="" target="_blank">Ver site</a>
+          </div>
+        </Projeto1>
+        <div className='Descrição'>
+          <h1>Requiem Protocol – Sistema de Monitoramento e Segurança</h1>
+          <p>
+            Requiem Protocol é uma aplicação web full-stack inspirada no universo<br />
+Resident Evil, desenvolvida para simular um sistema de monitoramento<br />
+de ameaças e gerenciamento de segurança. O projeto conta com dashboard<br />
+interativo, gerenciamento de alertas, autenticação e rotas protegidas.<br />
+Sua interface combina elementos futuristas, animações e efeitos visuais,<br />
+proporcionando uma experiência imersiva e demonstrando conhecimentos<br />
+em desenvolvimento front-end, back-end e integração com APIs REST.
+          </p>
+          <TecnologiasP3>
+            <img src= {ReactIcon} alt="React"/>
+            <img src= {NodeIcon} alt="Node.js"/>
+            <img src= {JavaIcon} alt="Java"/>
+            <img src= {ViteIcon} alt="Vite"/>
+            <img src= {StyledIcon} alt="Styled Components"/>
+            <img src= {FrameIcon} alt="Framer Motion"/>
+            <img src= {ExpressIcon} alt="Express"/>
+            <img src= {MongoIcon} alt="MongoDB"/>
+           
+          </TecnologiasP3>
+        </div>
+      </CaixaProjeto>
+    </motion.div>
+    
     <motion.div 
       variants={variants2} 
       initial="hidden" 
@@ -238,6 +284,8 @@ function App() {
         </div>
       </CaixaProjeto>
     </motion.div>
+
+
     <motion.div 
       variants={variants} 
       initial="hidden" 
@@ -275,281 +323,7 @@ function App() {
 
 
 
-<Projetos2 id='projetos'>
-  <h1 className='Titulo-Projetos'>Projetos Pessoais</h1>
-  <Projeto>
-    <motion.div 
-      variants={variants2} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto3} alt="Projeto 3"/>
-          <div className='overlay1'>
-            <h3>Resident Evil 4</h3>
-            <a href="https://resident-evil-4-sousadev.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/Resident-Evil-4" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Resident Evil 4</h1>
-          <p>
-            Projeto front-end inspirado no jogo Resident Evil 4, desenvolvido com foco<br />
-            em identidade visual, imersão temática e experiência do usuário. O objetivo<br />
-            foi recriar uma interface impactante, utilizando imagens, tipografia e cores<br />
-            para transmitir a atmosfera sombria e intensa do jogo. Este projeto demonstra<br />
-            criatividade, atenção aos detalhes visuais e capacidade de transformar referências<br />
-            do universo dos games em uma experiência web responsiva e bem estruturada, aplicando<br />
-            boas práticas de front-end.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-    <motion.div 
-      variants={variants} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto4} alt="Projeto 4"/>
-          <div className='overlay1'>
-            <h3>Star Bucks</h3>
-            <a href="https://star-bucks-sousa-dev.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/StarBucks" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Star Bucks</h1>
-          <p>
-            Projeto front-end inspirado na identidade visual da Starbucks, desenvolvido com<br /> 
-            foco em layout moderno, responsividade e experiência do usuário. O objetivo foi<br />
-            recriar uma interface limpa e atrativa, destacando produtos, cores da marca e organização<br />
-            visual, além de praticar boas práticas de HTML, CSS e JavaScript.Este projeto demonstra<br />
-            atenção aos detalhes, fidelidade ao design e capacidade de transformar referências reais<br />
-            em interfaces funcionais e bem estruturadas.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
 
-    <motion.div 
-      variants={variants2} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-      
-        
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto5} alt="Projeto 5"/>
-          <div className='overlay1'>
-            <h3>Spotify</h3>
-            <a href="https://lista-de-tarefas-sousadev.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/spotify" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Spotify</h1>
-          <p>
-            Projeto front-end inspirado no design e na experiência do Spotify, com foco em layout<br />
-            moderno, organização visual e experiência do usuário. O objetivo foi recriar uma interface<br />
-            que remete ao estilo da plataforma, trabalhando com tipografia, cores, navegação<br /> 
-            e responsividade para diferentes tamanhos de tela. Este projeto demonstra domínio de HTML,<br />
-            CSS e JavaScript, além da capacidade de transformar interfaces complexas em páginas<br />
-            acessíveis e esteticamente agradáveis,aplicando boas práticas de desenvolvimento front-end.
-          </p>
-
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-          
-        </div>
-        
-        
-      
-      </CaixaProjeto>
-    </motion.div>
-
-    <motion.div
-      variants={variants} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto6} alt="Projeto 6"/>
-          <div className='overlay1'>
-            <h3>Irmãos Mario e Luigi</h3>
-            <a href="https://irmaos-mario-e-luigi.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/Mario-Bros" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Irmãos Mario e Luigi - Heróis do Enccanamento!</h1>
-          <p>
-            Quando o problema é vazamento, cano entupido ou torneira pingando, quem você,<br />
-            vai chamar? Mario e Luigi! Com experiência única e muito bom humor, os irmãos mais<br />
-            famosos do Reino dos Cogumelos estão prontos para resolver qualquer<br />
-            emergência de encanamento com agilidade, confiança e um toque especial de diversão.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-
-    <motion.div 
-      variants={variants2} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto7} alt="Projeto 7"/>
-          <div className='overlay1'>
-            <h3>Atletas Olímpicos</h3>
-            <a href="https://atletas-olimpicos.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/Olimpiadas" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Atletas no Brasil!</h1>
-          <p>
-            Atletas no Brasil é uma aplicação web desenvolvida para facilitar a pesquisa<br />
-            de atletas brasileiros que competiram nas Olimpíadas de 2024. Na interface,<br />
-            o usuário pode digitar o nome do atleta ou do esporte e, em seguida,<br />
-            clicar no botão de Pesquisar para visualizar os resultados.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-
-
-    <motion.div 
-      variants={variants} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto8} alt="Projeto 9"/>
-          <div className='overlay1'>
-            <h3>Weather Forecast App</h3>
-            <a href="https://previsaodotemposousadev.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/previsao-do-tempo" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Weather Forecast App</h1>
-          <p>
-            Projeto front-end de previsão do tempo, desenvolvido com foco em consumo de API,<br />
-            exibição dinâmica de dados e experiência do usuário. O objetivo foi criar uma interface<br />
-            funcional que apresenta informações climáticas de forma clara e responsiva, trabalhando<br />
-            com requisições à API, estrutura de dados e atualização em tempo real.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-
-
-    <motion.div 
-      variants={variants2} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto9} alt="Projeto 9"/>
-          <div className='overlay1'>
-            <h3>Five Nights At Freddy's</h3>
-            <a href="https://welcometofivenightsatfreddys.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/Five-Nights-At-Freddy-s" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>Five Nights At Freddy's</h1>
-          <p>
-            Projeto front-end inspirado no universo de Five Nights at Freddy’s, desenvolvido com foco<br />
-            em identidade visual, interatividade e experiência do usuário. O objetivo foi recriar uma<br />
-            interface temática que remete à atmosfera marcante do jogo, trabalhando com tipografia,<br />
-            imagens,efeitos visuais e responsividade.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-
-    <motion.div 
-      variants={variants} 
-      initial="hidden" 
-      whileInView="show" 
-      viewport={{ once: true, amount: 0.2 }} 
-    >
-      <CaixaProjeto>
-        <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto10} alt="Projeto 11"/>
-          <div className='overlay1'>
-            <h3>PokeDev</h3>
-            <a href="https://poke-devs.netlify.app/" target="_blank">Ver site</a>
-            <a href="https://github.com/gabrisousa/projeto-pokedevs" target="_blank">Github</a>
-          </div>
-        </Projeto1>
-        <div className='Descrição'>
-          <h1>PokeDev</h1>
-          <p>
-            PokéDevs é um projeto front-end inspirado no universo Pokémon, desenvolvido com foco em<br />
-            consumo de APIs, interface interativa e experiência do usuário. O objetivo foi criar uma<br />
-            aplicação que apresenta dados reais de Pokémon de forma visualmente atrativa, utilizando<br />
-            requisições à API, organização de cards e responsividade para diferentes telas.
-          </p>
-          <TecnologiasP3>
-            <img src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000"/>
-            <img src="https://img.icons8.com/?size=100&id=108784&format=png&color=000000"/>
-          </TecnologiasP3>
-        </div>
-      </CaixaProjeto>
-    </motion.div>
-  </Projeto>
-</Projetos2>
 
 
         {/* CONTATO */}
