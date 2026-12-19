@@ -587,6 +587,8 @@ height: 150px;
 
 export const TecnologiasP1 = styled.div`
 margin-top: 10px;
+display: flex;
+gap: 20px;
 
 img {
   height: 35px;

@@ -8,6 +8,8 @@ import Logo2 from './assets/Logo2.png'
 import FotoPerfil from './assets/foto.png'
 import FotoProjeto1 from './assets/Imagem-projeto1.png'
 import FotoProjeto2 from './assets/Imagem-projeto2.png'
+import FotoProjeto3 from './assets/Imagem-projeto3.png'
+import FotoProjeto4 from './assets/Imagem-projeto4.png'
 import VideoFundo from './assets/videoFundo.mp4'
 import ReactIcon from "./assets/react.svg";
 import NodeIcon from "./assets/nodejs.svg";
@@ -17,6 +19,8 @@ import StyledIcon from "./assets/styledcomponents.svg";
 import FrameIcon from "./assets/framer-motion-white.svg";
 import ExpressIcon from "./assets/express-white.svg";
 import MongoIcon from "./assets/mongodb.svg";
+import HTMLIcon from "./assets/html5.svg";
+import CSSIcon from "./assets/css3.svg";
 
 
 
@@ -213,7 +217,7 @@ function App() {
   <Projeto>
 
     <motion.div 
-      variants={variants2} 
+      variants={variants} 
       initial="hidden" 
       whileInView="show" 
       viewport={{ once: true, amount: 0.2 }} 
@@ -222,7 +226,44 @@ function App() {
         <Projeto1>
           <FotoP1 className='FotoP1' src={FotoProjeto1} alt="Projeto 1"/>
           <div className='overlay1'>
-            <h3>Requiem Protocol – Sistema de Monitoramento e Segurança</h3>
+            <h3>LR Materiais de Construção</h3>
+            <a href="https://lrmateriaisdeconstrucao.com.br/" target="_blank">Ver site</a>
+          </div>
+        </Projeto1>
+        <div className='Descrição'>
+          <h1>LR Materiais de Construção – Site Institucional</h1>
+          <p>
+            Site institucional desenvolvido para a LR Materiais de Construção,<br />
+com o objetivo de ampliar sua presença digital e facilitar o acesso<br />
+dos clientes aos seus produtos e serviços. O projeto conta com uma<br />
+interface moderna e responsiva, apresentação dos setores da empresa,<br />
+integração com WhatsApp e Instagram, além de navegação interativa.<br />
+Desenvolvido com foco em usabilidade, identidade visual, desempenho<br />
+e experiência do usuário em diferentes dispositivos.
+          </p>
+          <TecnologiasP1>
+            <img src= {ReactIcon} alt="React"/>
+            <img src= {JavaIcon} alt="Java"/>
+            <img src= {ViteIcon} alt="Vite"/>
+            <img src= {StyledIcon} alt="Styled Components"/>
+            <img src= {HTMLIcon} alt="HTML5"/>
+            <img src= {CSSIcon} alt="CSS3"/>
+          </TecnologiasP1>
+        </div>
+      </CaixaProjeto>
+    </motion.div>
+
+    <motion.div 
+      variants={variants2} 
+      initial="hidden" 
+      whileInView="show" 
+      viewport={{ once: true, amount: 0.2 }} 
+    >
+      <CaixaProjeto>
+        <Projeto1>
+          <FotoP1 className='FotoP1' src={FotoProjeto2} alt="Projeto 1"/>
+          <div className='overlay1'>
+            <h3>Requiem Protocol</h3>
             <a href="" target="_blank">Ver site</a>
           </div>
         </Projeto1>
@@ -260,7 +301,7 @@ em desenvolvimento front-end, back-end e integração com APIs REST.
     >
       <CaixaProjeto>
         <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto1} alt="Projeto 1"/>
+          <FotoP1 className='FotoP1' src={FotoProjeto3} alt="Projeto 1"/>
           <div className='overlay1'>
             <h3>BK TECK EQUIPAMENTOS</h3>
             <a href="" target="_blank">Ver site</a>
@@ -294,7 +335,7 @@ em desenvolvimento front-end, back-end e integração com APIs REST.
     >
       <CaixaProjeto>
         <Projeto1>
-          <FotoP1 className='FotoP1' src={FotoProjeto2} alt="Projeto 2"/>
+          <FotoP1 className='FotoP1' src={FotoProjeto4} alt="Projeto 2"/>
           <div className='overlay1'>
             <h3>Max Sales</h3>
             <a href="https://salesmax.com.br/" target="_blank">Ver site</a>
@@ -315,8 +356,8 @@ em desenvolvimento front-end, back-end e integração com APIs REST.
       </CaixaProjeto>
     </motion.div>
 
-    
   </Projeto>
+  
 </Projetos>
 
 
