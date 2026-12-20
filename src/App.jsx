@@ -217,7 +217,7 @@ function App() {
   <Projeto>
 
     <motion.div 
-      variants={variants} 
+      variants={variants2} 
       initial="hidden" 
       whileInView="show" 
       viewport={{ once: true, amount: 0.2 }} 
@@ -254,7 +254,7 @@ e experiência do usuário em diferentes dispositivos.
     </motion.div>
 
     <motion.div 
-      variants={variants2} 
+      variants={variants} 
       initial="hidden" 
       whileInView="show" 
       viewport={{ once: true, amount: 0.2 }} 
